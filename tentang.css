@@ -1,0 +1,101 @@
+
+.btn-login {
+  background-color: #28a745; 
+  color: #fff;
+  border: none;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background-color: #218838; 
+}
+
+.hero1 {
+  position: relative;
+  background: url('foto5.jpg') no-repeat center center/cover;
+  color: #fff;
+  padding: 80px 20px;
+  z-index: 1;
+}
+
+.hero1::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); 
+  z-index: -1;
+}
+
+.hero h2, 
+.hero p {
+  position: relative;
+  z-index: 2;
+}
+
+.profile h3 {
+  color: black;
+  margin-bottom: 15px;
+}
+.profile p {
+  font-size: 1.1rem;
+}
+
+.vm-section h4 {
+  color: black;
+  margin-bottom: 10px;
+}
+.vm-section ul li {
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.contact h3 {
+  color: black;
+  margin-bottom: 15px;
+}
+.contact p {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+.contact a {
+  color: #007bff;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+.social-links a {
+  font-weight: 500;
+}
+
+.footer {
+  background-color: #1a1a1a;
+  color: #aaa;
+}
+
+.kotak-info {
+  border: 1px solid #28a745;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #fff;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kotak-info:hover {
+  transform: translateY(-5px);   
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.kotak-info h4 {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.kotak-info p, 
+.kotak-info ul {
+  color: #555;
+  margin: 0;
+}

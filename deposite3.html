@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buka Deposito</title>
+  <link rel="stylesheet" href="deposite.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h2>Deposito</h2>
+    </header>
+
+    <section class="card">
+      <p class="label">Jumlah Penempatan</p>
+      <input type="text" id="amountInput" class="amount-input" value="">
+      <p id="errorMsg" class="error-msg">Minimum Penempatan Deposito Rp 1.000.000</p>
+    </section>
+
+    <section class="card">
+      <p class="label">Jangka Waktu & Suku Bunga</p>
+      <div class="detail tenor-3">3 Bulan (15%) → <span class="hasil-bunga" data-tenor="3">Rp 0</span></div>
+    </section>
+
+    <section class="card">
+      <p class="label">Rincian Deposito</p>
+      <div class="detail">
+        <span>Instruksi Jatuh Tempo</span>
+        <span>Perpanjang Otomatis (Pokok)</span>
+      </div>
+      <div class="detail">
+        <span>Tanggal Jatuh Tempo</span>
+        <span>25 Oktober 2025</span>
+      </div>
+      <div class="detail">
+        <span>Tabungan Terhubung</span>
+        <span>Monza </span>
+      </div>
+    </section>
+
+    <div class="agreement">
+      <input type="checkbox" id="agree">
+      <label for="agree">
+        Saya menyetujui <a href="#">Syarat Layanan</a> dan 
+        <a href="#">Ringkasan Produk (RIPLAY)</a>
+      </label>
+    </div>
+
+    <button id="submitBtn">Buka Deposito</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

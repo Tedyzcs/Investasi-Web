@@ -1,0 +1,19 @@
+.btn-login {
+  background-color: #28a745; 
+  color: #fff;
+  border: none;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background-color: #218838; 
+}
+
+img.full-width {
+   display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    height: auto;
+    display: block;
+}
